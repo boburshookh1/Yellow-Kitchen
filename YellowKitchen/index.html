@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+  <title>Yellow Kitchen</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__content">
+        <div class="heaader_img">
+          <a href="#">
+            <img src="./images/Logo.png" alt="Logo">
+          </a>
+        </div>
+
+        <div class="header_menu">
+          <button class="login__btn">
+            <i class="material-symbols-outlined">person</i>Log In
+          </button>
+          <button href="#" class="cart__btn">
+            <i class="material-symbols-outlined">shopping_cart</i>0
+          </button>
+
+          <button class="menu__btn">
+            <i class="material-symbols-outlined">menu</i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Sidebar -->
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+      <button class="close__btn">
+        <i class="material-symbols-outlined">close</i>
+      </button>
+
+      <div class="contact__number">
+        <i class="material-symbols-outlined">call</i>
+
+        <span>
+          <h3>0800 111 126</h3>
+          <p>8:00 - 22:00</p>
+        </span>
+      </div>
+
+      <ul class="nav__links">
+        <li><a href="#info__delivery">Delivery info</a></li>
+        <li><a href="#about__info">About us</a></li>
+        <li><a href="#restaraunt__info">Restaurants</a></li>
+        <li><a href="#specialitcies__info">Specialities</a></li>
+      </ul>
+
+      <div class="lang__change">
+        <select name="lang" id="lang"> Uzbek  
+          <option value="1">English</option>
+          <option value="2">Uzbek</option>
+          <option value="3">Russia</option>
+        </select>
+      </div>
+
+    </div>
+  </header>
+
+
+
+  <!-- Hero section  -->
+  <section class="hero__container container">
+    <div class="hero__content">
+
+      <div class="hero__data">
+        <h1>Your Food court <br> at home</h1>
+
+        <div class="boxes">
+          <button>
+            <h5>Delivery</h5>
+            <p>Order in</p>
+          </button> 
+          <button>
+            <h5>Takeout</h5>
+            <p>Grab and go</p>
+          </button>
+
+        </div>
+      </div>
+
+
+
+      <div class="hero__image">
+        <div class="salad__image">
+          <img src="./images/saladphoto.png" alt="salad_image">
+        </div>
+      </div>
+
+
+    </div>
+    <div class="info__box">
+
+      <span>
+        <img src="./images/time-eat.png" alt="time-eat">
+        <p>delivery in all paris <br>
+          in less than 30 minutes</p>
+      </span>
+      <span>
+        <img src="./images/Vector.png" alt="vector">
+        <p>Free delivery <br> from 29 euros</p>
+      </span>
+      <span>
+        <img src="./images/Group.png" alt="Group">
+        <p> Only fresh <br> and French products </p>
+      </span>
+    </div>
+  </section>
+
+  <!-- Swiper section -->
+  <div class="container">
+
+    <div class="swiper__header" id="restaraunt__info">
+      <h2>Resaraunts</h2>
+      <button>show all </button>
+    </div>
+
+    <div class="swiper__body">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="./images/swipe/burger.png" alt="restaraunt">
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/swipe/pastifigio.png" alt="restaraunt">
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/swipe/believe.png" alt="restaraunt">
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/swipe/vietnamese.png" alt="restaraunt">
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/swipe/vietnamese.png" alt="restaraunt">
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </div>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+   <script src="./js/firstSwiper.js"></script>
+  </div>
+
+  <!-- Adress section -->
+
+  <section class="address__section">
+    <div class="container">
+      <div class="address__content" id="info__delivery">
+
+        <div class="info__wrapper">
+          <h2>Your nearest restaurants</h2>
+          <p> Each kitchen works with its own delivery area <br>to
+            deliver food to you as soon as possible </p>
+        </div>
+
+        <div class="info__btn">
+          <div class="sepa">
+            <label for="address">
+              <i class="material-symbols-outlined">location_on</i>
+            </label>
+
+            <input type="text" id="address" name="address" placeholder="Enter delivery address">
+          </div>
+
+          <button>Send</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialities -->
+  <section class="specialities" id="specialitcies__info">
+    <div class="container">
+      <div class="specialitesIn">
+
+        <div class="specialities__header">
+          <h2>Specialities</h2>
+          <button>show all</button>
+        </div>
+
+        <div class="swiper__body">
+          <div class="swiper mySwiper2">
+
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="./images/specialiticies/bagel.png" alt="specialiticies">
+                <p>Bagel</p>
+              </div>
+              <div class="swiper-slide"><img src="./images/specialiticies/burger.png" alt="specialiticies">
+                <p>Burger</p>
+              </div>
+              <div class="swiper-slide">
+                <img src="./images/specialiticies/chicken.png" alt="specialiticies">
+                <p>Chicken</p>
+              </div>
+              <div class="swiper-slide">
+                <img src="./images/specialiticies/fish.png" alt="specialiticies">
+                <p>Fish</p>
+              </div>
+              <div class="swiper-slide">
+                <img src="./images/specialiticies/fishnchips.png" alt="specialiticies">
+                <p>Fishnchips</p>
+              </div>
+              <div class="swiper-slide">
+                <img src="./images/specialiticies/pizza.png" alt="specialiticies">
+                <p>Pizza</p>
+              </div>
+              <div class="swiper-slide">
+                <img src="./images/specialiticies/raviolli.png" alt="specialiticies">
+                <p>Raviolli</p>
+              </div>
+              <div class="swiper-slide">
+                <img src="./images/specialiticies/vegan.png" alt="specialiticies">
+                <p>Vegan</p>
+              </div>
+              <div class="swiper-slide ">
+                <img src="./images/specialiticies/vegan.png" alt="specialiticies">
+                <p>Vegan</p>
+              </div>
+            </div>
+            <div class="swiper-button-next swiper2-next"></div>
+            <div class="swiper-button-prev swiper2-prev"></div>
+          </div>
+          <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+          <script src="./js/"></script>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Statistics 
+   -->
+  <section class="statistics">
+    <div class="container">
+      <div class="statistics__content">
+        <div class="num">
+          <div class="number">
+            <h2>1</h2>
+          </div>
+          <p>kitchen</p>
+        </div>
+        <div class="num">
+          <div class="number">
+            <h2>11</h2>
+          </div>
+          <p>specialiticies</p>
+        </div>
+        <div class="num">
+          <div class="number">
+            <h2>11</h2>
+          </div>
+          <p>restaurants</p>
+        </div>
+        <div class="num">
+          <div class="number">
+            <h2>1</h2>
+          </div>
+          <p>transport costs</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map section -->
+  <section class="map">
+    <div class="container">
+      <img src="./images/map/Map.png" alt="Locations_map" />
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="community">
+    <div class="container">
+      <div class="community__content">
+        <h2><b>#YellowKitchens</b> in instagram</h2>
+        <div class="community__data">
+          <img src="./images/community/Rectangle 10.png" alt="cmmnty1" />
+          <img src="./images/community/Rectangle 11.png" alt="cmmnty2" />
+          <img src="./images/community/Rectangle 12.png" alt="cmmnty3" />
+          <img src="./images/community/Rectangle 13.png" alt="cmmnty4" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+    <div class="container">
+      <div class="footer">
+        <div class="footer__info">
+          <div class="footerLogos">
+            <div class="footer__logo">
+              <img src="./images/footerlogo/Logo56.png" alt="Logo">
+            </div>
+            <div class="logo">
+              <img src="./images/footerlogo/app-img1-1.png" alt="AppStore">
+              <img src="./images/footerlogo/app-img2-1.png" alt="PlayMarket">
+            </div>
+          </div>
+
+          <div class="footer__menu" id="about__info">  
+            <div class="aboutUs">
+              <h2>About Us</h2>
+              <div class="aboutNav">
+                <nav>
+                  <a href="#">Concept</a>
+                  <a href="#">Franchise</a>
+                  <a href="#">Business</a>
+                  <a href="#">Restaurant signup</a>
+                  <a href="#">For Investors</a>
+                </nav>
+              </div>
+            </div>
+
+            <div class="aboutUs">
+              <h2>Contact us</h2>
+              <div class="aboutNav">
+                <nav>
+                  <a href="#">Yellow kitchen Paris 11</a>
+                  <a href="#">69 avenue de la Republique 75011 Paris</a>
+                  <a href="#">0800 111 126</a>
+                  <a href="#">contact@yellowkitchens.com</a>
+                </nav>
+              </div>
+            </div>
+
+            <div class="aboutUs">
+              <h2>Get help</h2>
+              <div class="aboutNav">
+                <nav>
+                  <a href="#">Read FAQs</a>
+                  <a href="#">Restaurants</a>
+                  <a href="#">Specialities</a>
+                  <a href="#">Sign up to deliver</a>
+                  <a href="#">English</a>
+                </nav>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="footer__link">
+          <div class="socialMedia">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+              <path d="M0 0h24v24H0z" fill="none" />
+              <path fill="currentColor"
+                d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8A1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5a5 5 0 0 1-5 5a5 5 0 0 1-5-5a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3" />
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+              <path d="M0 0h24v24H0z" fill="none" />
+              <path fill="currentColor"
+                d="M22.46 6c-.77.35-1.6.58-2.46.69c.88-.53 1.56-1.37 1.88-2.38c-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29c0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15c0 1.49.75 2.81 1.91 3.56c-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.2 4.2 0 0 1-1.93.07a4.28 4.28 0 0 0 4 2.98a8.52 8.52 0 0 1-5.33 1.84q-.51 0-1.02-.06C3.44 20.29 5.7 21 8.12 21C16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56c.84-.6 1.56-1.36 2.14-2.23" />
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+              <path d="M0 0h24v24H0z" fill="none" />
+              <path fill="currentColor"
+                d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95" />
+            </svg>
+          </div>
+          <div class="terms">
+            <p>Privacy Policy</p>
+            <p>Terms</p>
+            <p class="since">© 2020 Yellow kitchen</p>
+        </div>
+      </div>
+    </div>
+    </div>
+  </footer>
+
+
+  <script src="./js/app.js"></script>
+</body>
+
+</html>

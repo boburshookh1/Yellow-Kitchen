@@ -39,12 +39,6 @@
     border-bottom: 1px solid #D4D7E5;
 }
 
-.header__content{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding-block: 16px;
-}
 
 /* Hero section */
 
@@ -188,9 +182,9 @@
        align-items: center;
     
 }
-.info__wrapper{
-    padding: 96px;
-}   
+    .info__wrapper{
+        padding: 96px;
+    }   
 .info__wrapper h2{
         color: #3F4255;
         font-family: "Poppins", sans-serif;
@@ -321,7 +315,10 @@
     align-items: center;
     gap: 96px;
 }
-    
+.num {
+  display: flex;
+  flex-direction: column;
+}
 .statistics__content .num h2{
     position: relative;
     width: 126px;

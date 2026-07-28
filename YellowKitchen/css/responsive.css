@@ -214,6 +214,11 @@
     align-items : center;
     gap : 30px
 }
+.num {
+    display: flex;
+    flex-direction: column;
+    align-items: center;        
+}
 .statistics{
     background-image: url(../images/statistics/bg.png);
     background-repeat: no-repeat;

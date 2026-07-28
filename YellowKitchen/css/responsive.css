@@ -223,7 +223,7 @@
     background-image: url(../images/statistics/bg.png);
     background-repeat: no-repeat;
     background-size: cover;
-    height: 440px;
+    height: 460px;
 }
 }
 
@@ -259,6 +259,9 @@
     font-size: 40px;
     
 }
+.info__box{
+    text-align: center;
+}
 .boxes {
     display: flex;
     flex-direction: column;
@@ -288,4 +291,12 @@
 .sepa{
     width:auto
 }
+.footer__link{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content:center;
+    left: 1px
+}   
 }
